@@ -1,0 +1,5 @@
+# The hosting serves the project root, but CodeIgniter's web root is public/.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
