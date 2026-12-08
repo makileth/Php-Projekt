@@ -2,25 +2,19 @@
 
 namespace App\Controllers;
 
+use App\Models\PersonenModel;
+
 class Personen extends BaseController
 {
     public function getIndex()
     {
-        var_dump('Gruppennummer: 14');
-    }
-
-    public function spalten()
-    {
+        $mymodel = new PersonenModel();
+        $data['personen'] = $mymodel->getData();
+        
         echo view('templates/header');
         echo view('templates/menu');
-        echo view('spalten');
+        echo view('pages/personen', $data);
         echo view('templates/footer');
-    }
-    public function spaltenErstellen()
-    {
-        echo view('templates/header');
-        echo view('templates/menu');
-        echo view('spalten_erstellen');
-        echo view('templates/footer');
+            
     }
 }
