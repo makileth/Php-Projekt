@@ -6,7 +6,7 @@
             </div>
             <div class="card-body">
 
-                <a href="<?= site_url('personen/erstellen') ?>" class="btn btn-primary mb-3">Erstellen</a>
+                <a href="#" class="btn btn-primary mb-3">Erstellen</a>
 
                 <table class="table table-striped table-hover">
                     <thead>
@@ -14,8 +14,6 @@
                             <th>ID</th>
                             <th>Vorname</th>
                             <th>Name</th>
-                            <th>PLZ</th>
-                            <th>Wohnort</th>
                             <th>E-Mail</th>
                             <th>Bearbeiten</th>
                         </tr>
@@ -26,10 +24,11 @@
                             <td><?= esc($person['id']) ?></td>
                             <td><?= esc($person['vorname']) ?></td>
                             <td><?= esc($person['name']) ?></td>
-                            <td><?= esc($person['plz']) ?></td>
-                            <td><?= esc($person['wohnort']) ?></td>
                             <td><?= esc($person['email']) ?></td>
                             <td>
+                                <a href="#" class="text-primary me-2" title="Bearbeiten"><i class="fa-solid fa-pen-to-square"></i></a>
+                                <a href="#" class="text-primary" title="Löschen"><i class="fa-solid fa-trash"></i></a>
+                            </td>
                         </tr>
                         <?php endforeach; ?>
                     </tbody>
